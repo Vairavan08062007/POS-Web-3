@@ -1,0 +1,55 @@
+.editable-element {
+    position: relative;
+    cursor: pointer;
+    border: 1px dashed transparent;
+    transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+    border-radius: 4px;
+}
+
+.editable-element:hover {
+    border-color: #3b82f6;
+    /* accent */
+    background-color: rgba(59, 130, 246, 0.05);
+    box-shadow: 0 0 0 1px rgba(59, 130, 246, 0.1);
+}
+
+.edit-icon {
+    font-size: 0.85em;
+    margin-left: 8px;
+    opacity: 0;
+    transition: transform 0.2s, opacity 0.2s;
+    display: inline-block;
+    filter: grayscale(100%);
+}
+
+.editable-element:hover .edit-icon {
+    opacity: 0.6;
+    transform: translateX(2px) scale(1.1);
+}
+
+.editable-input {
+    font-family: inherit;
+    font-size: inherit;
+    font-weight: inherit;
+    color: #1e293b;
+    /* text-primary */
+    width: 100%;
+    min-width: 200px;
+    border: 2px solid #3b82f6;
+    /* accent */
+    border-radius: 6px;
+    padding: 6px 12px;
+    background: white;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+    outline: none;
+    transition: all 0.2s;
+}
+
+.editable-input:focus {
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.2);
+}
+
+textarea.editable-input {
+    min-height: 100px;
+    resize: vertical;
+}
